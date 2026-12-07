@@ -100,7 +100,6 @@ export default function RelataHeader() {
               id="logo"
               style={{ height: "3rem", width: "auto" }}
             />
-            Test
           </Link>
           <nav
             className="hidden items-center gap-9 text-[11px] font-medium uppercase tracking-[0.22em] lg:flex"
