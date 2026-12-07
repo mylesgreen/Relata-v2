@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import RelataContact from "@/components/relata-contact";
 import { homepageServices } from "@/app/data/homepageServices";
 import HeroVideo from "@/components/hero-video";
+import { FadeInOnScroll } from "@/components/fade-in-on-scroll";
 
 const thumbnail = {
   url: "https://www.alfredorafael.com/wp-content/uploads/2026/11/Relata-Thumbnail.png",
@@ -98,21 +99,25 @@ export default function Home() {
             </em>{" "}
             understanding of the world.
           </h2>
-          <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            We depend on each other – and we flourish when we understand one
-            another, recognize each other's humanity, and take action to promote
-            our collective well-being.
-          </p>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            <strong>
-              Relata is a strategic communications and digital media agency
-            </strong>{" "}
-            that helps mission-driven organizations turn their values into
-            meaningful connections and lasting impact. Through communications
-            strategy, digital storytelling, creative production, and in-person
-            and remote training sessions, we help our clients build stronger
-            relationships with the people and communities they serve
-          </p>
+          <FadeInOnScroll delay={300}>
+            <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              We depend on each other – and we flourish when we understand one
+              another, recognize each other's humanity, and take action to
+              promote our collective well-being.
+            </p>
+          </FadeInOnScroll>
+          <FadeInOnScroll delay={500}>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              <strong>
+                Relata is a strategic communications and digital media agency
+              </strong>{" "}
+              that helps mission-driven organizations turn their values into
+              meaningful connections and lasting impact. Through communications
+              strategy, digital storytelling, creative production, and in-person
+              and remote training sessions, we help our clients build stronger
+              relationships with the people and communities they serve
+            </p>
+          </FadeInOnScroll>
           <hr className="my-10 border-t border-[#b58d3a]/20" />
 
           <h2 className="max-w-4xl text-4xl font-medium leading-tight tracking-[-.04em] sm:text-6xl">
@@ -120,15 +125,17 @@ export default function Home() {
             <em className="font-serif font-normal text-[#b58d3a]">mission</em>{" "}
             matters
           </h2>
-          <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            Whether you run a start-up, non-profit or NGO, we achieve digital
-            communications excellence thru professionalism, experience, and a
-            relational approach with all of our clients.
-          </p>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-            It is our privilege to make our world more peaceful, respectful, and
-            interconnected through strategic digital communications.
-          </p>
+          <FadeInOnScroll delay={800}>
+            <p className="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              Whether you run a start-up, non-profit or NGO, we achieve digital
+              communications excellence thru professionalism, experience, and a
+              relational approach with all of our clients.
+            </p>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              It is our privilege to make our world more peaceful, respectful,
+              and interconnected through strategic digital communications.
+            </p>
+          </FadeInOnScroll>
         </div>
       </section>
 
