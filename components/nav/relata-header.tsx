@@ -12,7 +12,10 @@ export default function RelataHeader() {
   const home = pathname === "/";
   const services = pathname === "/services";
   const [menuOpen, setMenuOpen] = useState(false);
-  const [activeSection, setActiveSection] = useState({ pathname: "", href: "" });
+  const [activeSection, setActiveSection] = useState({
+    pathname: "",
+    href: "",
+  });
 
   useEffect(() => {
     const sections = home
@@ -97,6 +100,7 @@ export default function RelataHeader() {
               id="logo"
               style={{ height: "3rem", width: "auto" }}
             />
+            Test
           </Link>
           <nav
             className="hidden items-center gap-9 text-[11px] font-medium uppercase tracking-[0.22em] lg:flex"
